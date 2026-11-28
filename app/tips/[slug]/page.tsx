@@ -38,7 +38,7 @@ export default async function TipPage({ params }: Props) {
     image: t.image ? [t.image.startsWith("/") ? `${site.url}${t.image}` : t.image] : undefined,
     datePublished: t.date,
     dateModified: t.date,
-    author: { "@type": "Person", name: site.author },
+    author: { "@type": "Organization", name: site.author },
     publisher: { "@type": "Organization", name: site.name, url: site.url },
     mainEntityOfPage: url,
   };

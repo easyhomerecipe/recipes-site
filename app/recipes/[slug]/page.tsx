@@ -44,7 +44,7 @@ export default async function RecipePage({ params }: Props) {
     name: r.title,
     description: r.description,
     image: [r.image.startsWith("/") ? `${site.url}${r.image}` : r.image],
-    author: { "@type": "Person", name: site.author },
+    author: { "@type": "Organization", name: site.author },
     datePublished: r.date,
     dateModified: r.updated || r.date,
     prepTime: iso(r.prepTime),

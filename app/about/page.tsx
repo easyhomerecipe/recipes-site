@@ -12,7 +12,7 @@ export default function About() {
         ingredient lists, step-by-step instructions, cooking times and practical tips.
       </p>
       <p>
-        Behind the blog is {site.author}, a home cook who loves Moroccan flavors and quick everyday meals.
+        Behind the blog is a small team of home cooks who love Moroccan flavors and quick everyday meals.
       </p>
       <p>Questions or suggestions? Contact us at: contact@easyhomerecipe.com</p>
     </div>
