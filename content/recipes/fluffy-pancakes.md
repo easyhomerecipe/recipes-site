@@ -1,6 +1,6 @@
 ---
-title: "Fluffy Pancakes from Scratch - Perfect for Holiday Mornings"
-description: "Make fluffy pancakes from scratch with basic ingredients, perfect for holiday breakfasts. Enjoy the ease and deliciousness of this classic recipe!"
+title: "Pancake Recipe from Scratch: Fluffy & Easy in 25 Minutes"
+description: "This easy pancake recipe from scratch makes fluffy, golden pancakes in 25 minutes with flour, milk, egg and butter. Perfect for breakfast and holiday mornings."
 date: "2026-11-28"
 image: "/images/fluffy-pancakes.jpg"
 imageAlt: "stack of fluffy pancakes topped with syrup and butter"
