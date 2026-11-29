@@ -45,7 +45,7 @@ function read(file: string): Recipe {
     updated: safeIso(data.updated),
     image: data.image,
     imageAlt: data.imageAlt,
-    category: data.category,
+    category: String(data.category ?? "").trim().toLowerCase(),
     tags: data.tags ?? [],
     cuisine: data.cuisine,
     prepTime: data.prepTime ?? 0,
