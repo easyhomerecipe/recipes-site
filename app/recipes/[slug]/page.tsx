@@ -68,7 +68,7 @@ export default async function RecipePage({ params }: Props) {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: site.url },
-      { "@type": "ListItem", position: 2, name: categoryName(r.category), item: `${site.url}/category/${r.category}` },
+      { "@type": "ListItem", position: 2, name: categoryName(r.category), item: `${site.url}/category/${r.category.toLowerCase()}` },
       { "@type": "ListItem", position: 3, name: r.title, item: url },
     ],
   };
@@ -91,7 +91,7 @@ export default async function RecipePage({ params }: Props) {
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
 
       <nav className="crumbs">
-        <Link href="/">Home</Link> › <Link href={`/category/${r.category}`}>{categoryName(r.category)}</Link> › {r.title}
+        <Link href="/">Home</Link> › <Link href={`/category/${r.category.toLowerCase()}`}>{categoryName(r.category)}</Link> › {r.title}
       </nav>
       <h1>{r.title}</h1>
       <p className="lead">{r.description}</p>
