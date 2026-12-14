@@ -4,7 +4,7 @@ description: "Juicy seasoned beef tacos ready in 30 minutes, topped with fresh p
 date: "2026-11-26"
 image: "/images/30-minute-classic-beef-tacos.jpg"
 imageAlt: "Three beef tacos with diced tomatoes, red onion, cilantro and avocado slices on a white plate"
-category: "Dinner"
+category: "dinner"
 cuisine: "Mexican"
 tags: ["beef", "tacos", "quick dinner", "mexican food"]
 prepTime: 10
