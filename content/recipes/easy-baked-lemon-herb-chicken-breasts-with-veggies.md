@@ -1,6 +1,6 @@
 ---
-title: "Skillet Lemon Garlic Chicken and Asparagus (20 Minutes)"
-description: "Pan-seared chicken and crisp asparagus cooked in one skillet with a bright lemon garlic butter sauce. A fast stovetop dinner ready in about 20 minutes."
+title: "Baked Lemon Herb Chicken Breasts with Veggies (45 Minutes)"
+description: "Juicy baked lemon herb chicken breasts with broccoli, cherry tomatoes and bell pepper. An easy oven dinner for four, ready in 45 minutes."
 date: "2026-11-25"
 image: "/images/easy-baked-lemon-herb-chicken-breasts-with-veggies.jpg"
 imageAlt: "Baked lemon herb chicken breasts served with fresh vegetables"
