@@ -57,3 +57,7 @@ The beauty of a tagine lies in its versatility. You can easily adapt this recipe
 
 ## Serving Suggestions
 Serve this flavorful tagine hot, garnished with fresh herbs. It goes beautifully with fluffy couscous or warm crusty bread, allowing you to savor every drop of the delicious sauce. Whether it’s a family dinner or a meal prep for the week, this vegetable tagine will not disappoint. Enjoy a taste of Morocco in your own kitchen!
+
+
+## Keep Cooking
+For more Moroccan flavors, try our [couscous with spiced vegetables and chickpeas](/recipes/savory-couscous-with-spiced-vegetables-and-chickpeas) or [slow cooker harira soup](/recipes/slow-cooker-harira-soup-chickpeas-lentils).

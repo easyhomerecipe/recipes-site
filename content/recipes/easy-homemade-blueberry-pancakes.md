@@ -54,3 +54,7 @@ Blueberries not only add a sweet and tangy flavor to pancakes, but they're also 
 
 ## Tips for Perfect Pancakes
 For the fluffiest pancakes, it’s important not to overmix the batter. A few lumps are totally fine! Also, keep your skillet at a medium heat; too high and the pancakes will burn before they’re cooked through. And most importantly, enjoy cooking them as much as you enjoy eating them!
+
+
+## Keep Cooking
+Need a breakfast you can make the night before? Try our [banana nut overnight oats](/recipes/banana-nut-overnight-oats).

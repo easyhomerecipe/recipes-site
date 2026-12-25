@@ -52,3 +52,7 @@ To achieve that perfect balance of softness and chewiness, it's important to not
 
 ## Baking Tips for Success
 When it comes to baking, every minute counts. Keep a close eye on your cookies as they bake; they will continue to cook on the baking sheet after being taken out of the oven. If you prefer a softer cookie, pull them out while the edges are just turning golden. And for those who love a bit of crunch, a few extra minutes in the oven will do the trick. So grab your apron, preheat your oven, and let's bake some chocolate chip cookies that will warm your heart and satisfy your sweet tooth!
+
+
+## Keep Cooking
+Baking for the holidays? Try our [gingerbread blondies with cream cheese frosting](/recipes/gingerbread-blondies-cream-cheese-frosting).

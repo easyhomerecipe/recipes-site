@@ -53,3 +53,7 @@ This recipe requires only a handful of ingredients and minimal prep time, making
 
 ## Cooking and Serving
 Once everything is prepared, pop it into the oven. The chicken will cook to juicy perfection while the vegetables roast alongside it, soaking up all those tasty juices. Once it’s done, a sprinkle of fresh parsley adds a nice finishing touch. Serve this dish with a side of whole grains for a balanced meal that’s rich in flavor and nutrients. Enjoy your healthy homemade dinner effortlessly!
+
+
+## Keep Cooking
+Learn [how to freeze and thaw chicken safely](/tips/freeze-and-thaw-chicken-safely) and [how to use marinades for more flavor](/tips/how-to-use-marinades-for-maximum-flavor-in-meat).

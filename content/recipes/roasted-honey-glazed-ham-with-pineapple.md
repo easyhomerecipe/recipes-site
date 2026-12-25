@@ -57,3 +57,7 @@ The combination of honey, brown sugar, and pineapple juice creates a delightful 
 ## A Simple Yet Impressive Recipe
 
 Despite its impressive appearance, this roast ham is surprisingly easy to prepare. With just a little prep and time in the oven, you'll have a show-stopping centerpiece for your celebration. Your guests will be asking for seconds, and there won't be any leftovers to spare! Enjoy the flavors and the joy this holiday season brings.
+
+
+## Keep Cooking
+Looking for a side dish? Try our [sweet potato casserole with marshmallows](/recipes/sweet-potato-casserole-marshmallows).

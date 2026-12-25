@@ -61,3 +61,7 @@ Tagine refers to both the cooking vessel and the method of cooking that brings o
 ## Enjoying Your Tagine
 
 After cooking, don't forget to garnish your dish with fresh cilantro for a pop of color and added freshness. Pair it with fluffy couscous or fresh bread to soak up the delicious sauce. This Moroccan Chicken Tagine is sure to become a favorite in your household, and you might even find that it tastes better the next day as the flavors continue to meld together!
+
+
+## Keep Cooking
+Serve it with [fluffy couscous with caramelized onions and raisins](/recipes/fluffy-couscous-caramelized-onions-raisins), or try our [Moroccan chicken bastilla](/recipes/moroccan-chicken-bastilla-with-almonds-and-cinnamon) next.
