@@ -52,3 +52,6 @@ Unlike many pancake recipes that use buttermilk, this one is incredibly simple a
 
 ## Perfect for Sharing
 These pancakes are not only quick to make but also perfect for sharing with family and friends. Serve them with hot beverages like coffee or cocoa to warm up those chilly winter mornings. Whether it’s a holiday brunch or a cozy family breakfast, these fluffy pancakes are bound to become a favorite tradition in your home.
+
+## More Pancake Ideas
+Love fruit in your pancakes? Try our [homemade blueberry pancakes](/recipes/easy-homemade-blueberry-pancakes) next. Out of butter? See [what you can use instead of butter](/tips/what-can-i-use-instead-of-butter).
